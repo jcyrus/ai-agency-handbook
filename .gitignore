@@ -29,3 +29,6 @@ compliance-docs/
 # Build artifacts
 dist/
 build/
+
+# Installer backups
+.handbook-backup/
