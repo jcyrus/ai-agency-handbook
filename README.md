@@ -1,63 +1,51 @@
 # AI Agency Handbook
 
-![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)
-[![Deploy to GitBook](https://img.shields.io/badge/Deploy-GitBook-3884FF?logo=gitbook&logoColor=white)](https://www.gitbook.com/)
+A practical guide to getting reliable work from coding agents, with skills you can install in Claude Code, Codex and Antigravity.
 
-The AI Agency Handbook is a role-based operating manual for running AI agents like a coordinated team instead of a generic chat surface. It documents the why, the handoff model, and the runnable setup needed to install agents, standardize outputs, and publish the handbook in GitBook.
+It is based on daily use across real projects. The short version: let one agent own the task, keep project knowledge in files, and spend human attention on review, approvals and proof that the change works.
 
-## What's In This Handbook
+## Start here
 
-| Section                          | Description                                                       | Who it's for                           |
-| -------------------------------- | ----------------------------------------------------------------- | -------------------------------------- |
-| [Handbook](handbook/README.md)   | Core philosophy, reusable skills, and handoff templates           | CTOs, technical leads, staff engineers |
-| [Agents](agents/README.md)       | Ten installable agent personas with clear roles and rules         | Developers, founders, AI operators     |
-| [Workflows](workflows/README.md) | Multi-agent orchestration guides for delivery and compliance      | Teams adopting structured AI workflows |
-| [Scripts](scripts/README.md)     | Shell automation for install, scaffolding, and GitBook validation | Maintainers, contributors, tool owners |
-| [Assets](assets/README.md)       | Migration notes and supporting design briefs                      | Design and documentation maintainers   |
+1. Read [The operating loop](handbook/operating-loop.md).
+2. Copy the [`AGENTS.md` template](templates/AGENTS.md) into your project and fill it in.
+3. Install the skills:
 
-## 2026 Staff Roster
+   ```bash
+   git clone https://github.com/jcyrus/ai-agency-handbook.git
+   cd ai-agency-handbook
+   bash scripts/install.sh --project ../my-app --dry-run
+   bash scripts/install.sh --project ../my-app
+   ```
 
-| Role             | Internal Title     | Recommended Model | Best Used For                                                     |
-| ---------------- | ------------------ | ----------------- | ----------------------------------------------------------------- |
-| Chief of Staff   | The Architect      | Claude Opus 4.6   | Strategy, PRDs, system design                                     |
-| Lead Designer    | The Visionary      | Google Stitch     | High-fidelity UI direction, design systems, prompt-driven layouts |
-| Senior Engineer  | The Builder        | GPT-5.3 Codex     | Implementation, refactoring, verification                         |
-| Researcher       | The Librarian      | Gemini 3 Pro      | Large-context analysis, legal compliance, deep scans              |
-| Intern (Offline) | The Offline Intern | Qwen 2.5 (14B)    | Local tests, commit messages, small fixes                         |
-| Intern (Online)  | The Intern         | Claude Haiku      | Fast scoped tasks through Copilot or API                          |
+4. If you use Claude Code, check that it [actually reads your `AGENTS.md`](handbook/multi-tool.md#claude-code-can-skip-agentsmd).
 
-## Quick Start
+## Handbook
 
-```bash
-bash scripts/install-agent.sh --agent system-architect --target cursor
-```
+| Page | Answers |
+|---|---|
+| [The operating loop](handbook/operating-loop.md) | How does work go from idea to verified result? |
+| [Prompting](handbook/prompting.md) | What should a prompt contain, and what should go? |
+| [Context](handbook/context.md) | What belongs in `AGENTS.md`, a skill, a hook or a decision record? |
+| [Models](handbook/models.md) | Which model and effort level for which work? |
+| [Review and verification](handbook/review-and-verification.md) | How do we know it's right, and that it's live? |
+| [Delegation](handbook/delegation.md) | When is a subagent worth it? |
+| [Autonomy and approvals](handbook/autonomy.md) | What may the agent do alone? |
+| [Working across tools](handbook/multi-tool.md) | How do three tools share one project? |
 
-```bash
-bash scripts/install-all-agents.sh --target cursor
-```
+## Skills
 
-```bash
-bash scripts/new-agent.sh --name "My Agent" --division "Engineering"
-```
+| Skill | Use it to |
+|---|---|
+| [pr-loop](skills/pr-loop/SKILL.md) | Take a branch to a merged, cleaned-up PR |
+| [verify-live](skills/verify-live/SKILL.md) | Prove that a deployed change works |
+| [session-handoff](skills/session-handoff/SKILL.md) | Continue work in a new session or another tool |
 
-## Deploy To GitBook
+There are also two [subagents for Claude Code](handbook/delegation.md#included-subagents), and [evals](evals/README.md) that show how the skills were tested, including two that were cut.
 
-1. Open GitBook and choose the GitHub import flow.
-2. Select this repository and keep the content root at `./`.
-3. GitBook will use `.gitbook.yaml`, `README.md`, and `SUMMARY.md` automatically.
+## Coming from the earlier version?
 
-Run the validation step before publishing:
-
-```bash
-bash scripts/validate-links.sh
-```
+The ten personas, their workflows and the Cursor, Aider and OpenCode setups were removed in December 2026. The [changelog](CHANGELOG.md) explains why and how to get them back.
 
 ## Contributing
 
-Use `scripts/new-agent.sh` to scaffold a new agent page, then update any related handbook, workflow, or script references before opening a pull request. Full contribution guidance lives in [CONTRIBUTING.md](CONTRIBUTING.md).
-
-## Core Philosophy
-
-- Architect first. Do not let implementation agents invent system design under delivery pressure.
-- Context is leverage. Use the Librarian when the problem depends on large source material or precise policy review.
-- Match the task to the smallest capable agent. Save deeper reasoning for architecture, review, and compliance.
+See [CONTRIBUTING.md](CONTRIBUTING.md). Licensed under [MIT](LICENSE).

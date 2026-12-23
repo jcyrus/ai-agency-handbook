@@ -1,47 +1,42 @@
-# Table of Contents
+# Table of contents
 
 - [Introduction](README.md)
-- [Contributing](CONTRIBUTING.md)
 
 ## Handbook
 
-- [Handbook Overview](handbook/README.md)
-- [Skills Overview](handbook/skills/README.md)
-  - [Rust TUI Engineering](handbook/skills/rust-tui-engineering.md)
-  - [Glassmorphism UI Engineering](handbook/skills/glassmorphism-ui.md)
-  - [AI-Driven Development](handbook/skills/ai-driven-development.md)
-- [Templates Overview](handbook/templates/README.md)
-  - [Architecture Specification](handbook/templates/architecture-spec.md)
-  - [Design Specification](handbook/templates/design-spec.md)
-  - [Implementation Brief](handbook/templates/implementation-brief.md)
-  - [Skill Definition](handbook/templates/skill-definition.md)
+- [The operating loop](handbook/operating-loop.md)
+- [Prompting](handbook/prompting.md)
+- [Context](handbook/context.md)
+- [Models](handbook/models.md)
+- [Review and verification](handbook/review-and-verification.md)
+- [Delegation](handbook/delegation.md)
+- [Autonomy and approvals](handbook/autonomy.md)
+- [Working across tools](handbook/multi-tool.md)
 
-## Agents
+## Skills
 
-- [Agent Directory](agents/README.md)
-  - [The Architect](agents/system-architect.md)
-  - [The Visionary](agents/design-visionary.md)
-  - [The Librarian](agents/compliance-researcher.md)
-  - [The Intern](agents/intern-online.md)
-  - [The Builder](agents/senior-builder.md)
-  - [The Strategist](agents/strategic-planner.md)
-  - [The Oracle](agents/review-oracle.md)
-  - [The Critic](agents/code-reviewer.md)
-  - [The Scribe](agents/documentation-writer.md)
-  - [The Offline Intern](agents/intern-local.md)
+- [PR loop](skills/pr-loop/SKILL.md)
+- [Verify live](skills/verify-live/SKILL.md)
+- [Session handoff](skills/session-handoff/SKILL.md)
 
-## Workflows
+## Subagents
 
-- [Workflow Overview](workflows/README.md)
-  - [Feature Handoff](workflows/feature-handoff.md)
-  - [Legal Review Loop](workflows/legal-review-loop.md)
-  - [Agent Skill Creation](workflows/agent-skill-creation.md)
+- [PR comment triage](subagents/pr-comment-triage.md)
+- [Source researcher](subagents/source-researcher.md)
 
-## Scripts
+## Templates
 
-- [Automation Overview](scripts/README.md)
+- [AGENTS.md](templates/AGENTS.md)
+- [Plan](templates/plan.md)
+- [Handoff](templates/handoff.md)
+- [Decision record](templates/adr.md)
 
-## Assets
+## Project
 
-- [Assets Overview](assets/README.md)
-- [Google Stitch Migration Notes](assets/stitch-notes.md)
+- [Scripts](scripts/README.md)
+- [Evals](evals/README.md)
+  - [PR loop scenarios](evals/pr-loop.md)
+  - [Verify live scenarios](evals/verify-live.md)
+  - [Session handoff scenarios](evals/session-handoff.md)
+- [Contributing](CONTRIBUTING.md)
+- [Changelog](CHANGELOG.md)
