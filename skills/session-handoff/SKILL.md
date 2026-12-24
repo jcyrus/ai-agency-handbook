@@ -1,6 +1,6 @@
 ---
 name: session-handoff
-description: Writes a handoff so a new session, another tool or another person can continue unfinished work without the conversation. Use when the user asks for a handoff, wants to continue in a new session, switches between coding agents, or stops with work still open.
+description: Writes a handoff so unfinished work can continue without this conversation. Use when asked for a handoff, moving to a new session or another coding agent, or stopping with work still open.
 ---
 
 # Session handoff
