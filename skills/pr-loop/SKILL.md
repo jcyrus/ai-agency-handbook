@@ -1,6 +1,6 @@
 ---
 name: pr-loop
-description: Takes finished work from a branch to a merged, cleaned-up pull request, including stacked PRs and staging-to-main release PRs. Use when the user asks to commit, push, open a PR, open a release PR, merge, sync staging and main, or delete merged branches.
+description: Takes a branch to a merged, cleaned-up PR, including stacked and release PRs. Use when asked to commit, push, open or merge a PR, sync staging and main, or delete merged branches.
 ---
 
 # PR loop

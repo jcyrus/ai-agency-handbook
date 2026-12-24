@@ -1,6 +1,6 @@
 ---
 name: verify-live
-description: Confirms that a deployed change really works in the running system, starting with which revision is live. Use after a merge, release or deploy, when the user says to watch the deployment, verify it in staging or production, or asks whether a fix is live.
+description: Confirms a deployed change works and which revision is live. Use after a merge, release or deploy, or when asked to watch a deployment, verify staging or production, or say if a fix is live.
 ---
 
 # Verify live

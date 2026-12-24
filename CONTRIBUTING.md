@@ -50,4 +50,4 @@ Be respectful, assume good intent and argue about the work, not the person. Main
 
 ## License
 
-Contributions are licensed under the project's [MIT license](LICENSE).
+Contributions are licensed under the project's [MIT license](https://github.com/jcyrus/ai-agency-handbook/blob/main/LICENSE).

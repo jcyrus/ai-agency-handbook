@@ -48,4 +48,4 @@ The ten personas, their workflows and the Cursor, Aider and OpenCode setups were
 
 ## Contributing
 
-See [CONTRIBUTING.md](CONTRIBUTING.md). Licensed under [MIT](LICENSE).
+See [CONTRIBUTING.md](CONTRIBUTING.md). Licensed under [MIT](https://github.com/jcyrus/ai-agency-handbook/blob/main/LICENSE).

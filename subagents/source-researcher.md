@@ -1,6 +1,6 @@
 ---
 name: source-researcher
-description: Answers a question from primary sources and cites each claim, for documentation, API behavior, regulations or long documents. Use when an answer must be traceable or may have changed recently. Has no edit or shell tools.
+description: Answers a question from primary sources and cites each claim. Use for documentation, API behavior, regulations or long documents, or when facts may have changed. Has no edit or shell tools.
 tools: Read, Grep, Glob, WebSearch, WebFetch
 model: sonnet
 effort: medium
